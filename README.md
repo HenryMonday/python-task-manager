@@ -5,10 +5,24 @@ A command-line Task Manager application built with Python using Object-Oriented 
 ## Features
 
 - Add tasks
-- View tasks
-- Complete tasks
+- View active tasks
+- Mark tasks as completed
+- View completed tasks
 - Delete tasks
-- Save tasks to JSON
+- Save tasks using JSON
+
+## Technologies
+
+- Python
+- JSON
+- Object-Oriented Programming
+
+## Future Improvements
+
+- Due dates
+- Categories
+- SQLite database
+- User authentication
 
 ## Author
 
